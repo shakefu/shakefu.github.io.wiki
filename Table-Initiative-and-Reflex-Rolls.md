@@ -1,5 +1,3 @@
-## Table Order and Reflex Rounds
-
 This is a variant on Group Initiative.
 
 Start with DM and players rolling Initiative. If at least half the players beat the DM's roll (using the highest NPC initiative), the players will go first, otherwise the DM/monsters go first. This is the **Initiative Contest**.
